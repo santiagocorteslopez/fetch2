@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Crear nuevo post</h1>
+       <form id="formularioPost">
+            <div class="group">
+             <label for="titulo">Título:</label>
+             <input type="text" id="titulo" required placeholder="Ingrese el título del post">
+            </div>
+            <div class="group">
+             <label for="contenido">contenido:</label>
+             <textarea type="text" id="contenido" required placeholder="Ingrese el contenido del post"></textarea>
+            </div>
+            <button type="submit">enviar post</button>
+            
+        </form>
+
+         <div id="mensaje de estado"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
